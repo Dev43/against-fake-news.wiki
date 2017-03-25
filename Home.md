@@ -8,3 +8,8 @@
 
 * [WOT API](https://www.mywot.com/wiki/API)
 * [Built with](https://api.builtwith.com/)
+
+
+# Exemples de sites fake fr
+
+* [legorafi](http://www.legorafi.fr/)
